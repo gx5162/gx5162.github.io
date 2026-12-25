@@ -1,0 +1,14 @@
+---
+layout: default
+title: Misc
+permalink: /misc/
+---
+<h2 class="first" id="coursework">Coursework</h2>
+<table class="dated" aria-labelledby="coursework">
+  {% for course in site.data.coursework %}
+  <tr>
+    <td class="date">{{ course[0] | escape | replace: '/', '/<wbr>' }}</td>
+    <td>{{ course[1] | escape }}</td>
+  </tr>
+  {% endfor %}
+</table>

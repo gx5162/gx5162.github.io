@@ -1,0 +1,36 @@
+# Site settings
+name: Junze Xie
+description: "Personal website of Junze Xie."
+url: "https://gx5162.github.io"
+baseurl: ""
+
+# Header navigation (lowercase, like the reference design).
+nav:
+  - title: about
+    url: /
+  - title: misc
+    url: /misc/
+
+# Links shown under the bio. Leave a value blank to hide it.
+links:
+  email: gx5162@princeton.edu   # shown only after a click, to deter scrapers
+  github: gx5162
+  scholar:         # full Google Scholar profile URL
+  cv:              # e.g. /pdfs/cv.pdf
+  linkedin: https://www.linkedin.com/in/junze-xie-7a99bb333/
+  x: https://x.com/gx5162
+
+# Profile photo
+avatar: /images/profile.jpg
+
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-sitemap
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor
+  - "images/IMG_5378 2.jpg"   # full-size original; the site uses images/profile.jpg

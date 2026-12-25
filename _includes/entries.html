@@ -1,0 +1,18 @@
+{% comment %} Usage: {% include entries.html items=site.data.publications %} {% endcomment %}
+{% capture me %}<b>{{ site.name }}</b>{% endcapture %}
+<ul class="entries">
+  {% for e in include.items %}
+  <li class="entry">
+    {% if e.image %}<img class="entry-thumb" src="{{ e.image | relative_url }}" alt="">{% endif %}
+    <div class="entry-body">
+      <p class="entry-title">{{ e.title }}</p>
+      <p class="entry-authors">{{ e.authors | replace: site.name, me }}</p>
+      {% if e.venue %}<p class="entry-meta">{{ e.venue }}</p>{% endif %}
+      <p class="entry-links">
+        {% for l in e.links %}<a href="{{ l[1] | relative_url }}">{{ l[0] }}</a>{% endfor %}
+      </p>
+      {% if e.summary %}<div class="entry-excerpt">{{ e.summary | markdownify }}</div>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>

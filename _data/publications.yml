@@ -1,0 +1,14 @@
+# Newest first. Your name (`name` in _config.yml) is bolded automatically.
+# image: thumbnail in /images/ (about 340px wide looks good).
+# links: any label -> URL, shown in the order written.
+# summary: optional one or two sentences (Markdown).
+- title: "Bartender-Bot: Liquid Handling Through Zero-Shot Sim-to-Real with Procedural Demonstrations"
+  authors: "Karhan Kayan, Junze Xie, Matthew Munoz, Sai Minnal, Anha Khan, Jia Deng"
+  venue: "Under review"
+  image: /images/bartender-bot.jpg
+  summary: >-
+    A robot policy trained only on procedurally generated containers, grasps, and
+    demonstrations that transfers zero-shot to real-world liquid handling from RGB input
+    alone, including glass and other non-Lambertian containers. It reaches 88.9% success
+    on grasp-lift-pour, uses a PyTorch-style API for composing new skills, and recovers
+    from human interference through contract-based skill execution.

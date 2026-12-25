@@ -1,0 +1,21 @@
+# Same fields as publications.yml. Delete all entries to hide the Projects section.
+- title: "Real2Proc: Recovering Articulated Procedural Indoor Scenes from Monocular RGB Video"
+  authors: "Junze Xie, Kyaw Naing, Ryan Jensen"
+  venue: "Princeton COS 429 (Computer Vision) final project, Fall 2026"
+  image: /images/real2proc.jpg
+  links:
+    code: https://github.com/gx5162/real2proc
+  summary: >-
+    Turns an RGB video of a room into a simulation-ready *scene program*: every object
+    is rebuilt as a separate [Infinigen](https://infinigen.org/) procedural asset, with
+    predicted generator parameters, articulated joints, and a fitted 6-DoF placement,
+    exported to URDF for robot simulation. On ARKitScenes videos it recovers the room's
+    metric scale to within 3.1% and gravity to within 2.5°.
+- title: "Vision-Based Drone Obstacle Avoidance with Imitation Learning"
+  authors: "Junze Xie, Dora Shen, Misael Rosero, Jiexuan Tang"
+  venue: "Princeton MAE 345 final project, Fall 2026"
+  image: /images/mae345-drone.jpg
+  summary: >-
+    A behavior-cloning policy that flies a Crazyflie through an obstacle course using
+    only its onboard camera: a ResNet-18 backbone predicting chunks of future actions
+    (0.5 s ahead), trained on keyboard-piloted demonstrations.

@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<div class="bio">
+  <div class="bio-text">
+    <p>
+      I am a undergraduate student at <a href="https://www.princeton.edu/">Princeton University</a>
+    </p>
+    <p>
+      I am broadly interested in robotics and 3D computer vision. I conduct application-oriented research with the goal of enabling robots to achieve general tasks reliably under diverse, dynamic, and irregular environments. Recently, I have been thinking about what makes a good architecture for robots that must both reason about a task and act on it in real time: how to divide the work between slow, deliberate planning and fast, reactive control.
+    {% assign L = site.links %}
+    <p class="bio-links">
+      {% if L.email %}<a href="#" id="emailHolder" data-r="{{ L.email | split: '' | reverse | join: '' }}"
+         onclick="this.textContent=this.dataset.r.split('').reverse().join('');this.href='mailto:'+this.textContent;this.onclick=null;return false;">Email</a>{% endif %}
+      {% if L.github %}<a href="https://github.com/{{ L.github }}">GitHub</a>{% endif %}
+      {% if L.scholar %}<a href="{{ L.scholar }}">Google Scholar</a>{% endif %}
+      {% if L.cv %}<a href="{{ L.cv | relative_url }}">CV</a>{% endif %}
+      {% if L.linkedin %}<a href="{{ L.linkedin }}">LinkedIn</a>{% endif %}
+      {% if L.x %}<a href="{{ L.x }}">X</a>{% endif %}
+    </p>
+  </div>
+  {% assign photo = site.static_files | where: "path", site.avatar | first %}
+  {% if photo %}<img class="bio-photo" alt="profile photo" src="{{ site.avatar | relative_url }}">{% endif %}
+</div>
+
+{% if site.data.publications.size > 0 %}
+<h2>Research</h2>
+{% include entries.html items=site.data.publications %}
+{% endif %}
+
+{% if site.data.projects.size > 0 %}
+<h2>Projects</h2>
+{% include entries.html items=site.data.projects %}
+{% endif %}
